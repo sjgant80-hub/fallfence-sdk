@@ -1,0 +1,36 @@
+{
+  "name": "@ai-native-solutions/fallfence-sdk",
+  "version": "1.0.0",
+  "description": "Sovereign debating assistant · archetype detector + technique matrix + response drafter. Extracted from fallfence.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "fallfence",
+    "debate",
+    "archetype",
+    "rhetoric",
+    "sovereign",
+    "ai-native-solutions"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjgant80-hub/fallfence-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fallfence-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
